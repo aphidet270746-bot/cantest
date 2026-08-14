@@ -28,6 +28,7 @@ Each env has `upload_port`/`monitor_port` hardcoded — edit `platformio.ini` if
 | `node12` | esp32dev | COM12 | `src/sender` | RealDash-style runMode simulator. Sends SDO frame id `0x601` (throtamp/throtcur) every 100ms via native TWAI. Type `1`-`4` in Serial Monitor to switch mode live. |
 | `node13` | esp32dev | COM13 | `src/receiver` | Receives on native TWAI, prints every frame, decodes `0x601` SDO (throtamp/throtcur). |
 | `t2can_com10` | esp32-s3-devkitc-1 | COM10 | `src/t2can_sender` | Same runMode simulator as node12, but sends via T-2Can **CAN-A** (MCP2515). Also reads CAN-A in the background. |
+| `t2can_a` | esp32-s3-devkitc-1 | COM10 | `src/t2can_a` | Combined test: sends id `0x123` counter frame every 200ms **and** prints every frame received, both via **CAN-A** (MCP2515). |
 | `t2can_sender_a` | esp32-s3-devkitc-1 | COM10 | `src/t2can_sender_a` | Minimal test: sends id `0x123` counter frame every 1s via **CAN-A** (MCP2515). |
 | `t2can_sender_b` | esp32-s3-devkitc-1 | COM10 | `src/t2can_sender_b` | Minimal test: sends id `0x123` counter frame every 1s via **CAN-B** (native TWAI). |
 | `t2can_receiver_a` | esp32-s3-devkitc-1 | COM10 | `src/t2can_receiver_a` | Prints every frame received on **CAN-A** (MCP2515). |

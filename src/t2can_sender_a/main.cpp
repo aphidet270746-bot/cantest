@@ -10,7 +10,7 @@
 #define MCP2515_RST 9
 #define MCP2515_INT 8
 
-#define SEND_INTERVAL_MS 1000
+#define SEND_INTERVAL_MS 200
 
 MCP2515 Can_A(MCP2515_CS, 10000000, &SPI);
 uint8_t counter = 0;
